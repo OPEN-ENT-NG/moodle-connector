@@ -28,10 +28,11 @@ Moodle permet de diffuser des documents (textes, audio, vidéo, etc.) et d’int
     "header": "${header}",
     "deleteCategoryId": ${deleteCategoryId},
     "publicBankCategoryId": ${publicBankCategoryId},
+    "selfEnrollmentCategoryId": ${selfEnrollmentCategoryId},
     "mainCategoryId": ${mainCategoryId},
     "userMail" : "${userMail}",
     "share": {
-        "overrideDefaultActions": "${moodleDefaultShare}"
+        "overrideDefaultActions": ${moodleDefaultShare}
     }
   }
 }
@@ -54,6 +55,7 @@ idGuest = Integer
 header = ${String}
 deleteCategoryId = Integer
 publicBankCategoryId = Integer
+selfEnrollmentCategoryId = Integer (catégorie Moodle des cours en auto-inscription : à l'ouverture d'un de ces cours, le compte Moodle de l'utilisateur est créé ou mis à jour, sauf pour les parents)
 mainCategoryId = Integer
 userMail = ${String}
 moodleDefaultShare = Array(String)
