@@ -22,7 +22,7 @@
   },
   "homepage": "",
   "dependencies": {
-    "entcore": "dev",
+    "entcore": "npm:@edifice.io/infra-front@dev",
     "@types/core-js": "0.9.42",
     "awesome-typescript-loader": "3.2.1",
     "core-js": "2.4.1",
@@ -34,13 +34,13 @@
     "webpack": "3.1.0",
     "webpack-stream": "3.2.0",
     "yargs": "^8.0.2",
-    "entcore-toolkit": "dev"
+    "entcore-toolkit": "npm:@edifice.io/toolkit@dev"
   },
   "devDependencies": {
     "@types/jquery": "^2.0.34",
     "@types/node": "18.19.86",
     "gulp-replace": "^1.1.3",
     "sass": "1.99.0",
-    "entcore-css-lib": "npm:ode-csslib@4.0.12"
+    "entcore-css-lib": "npm:@edifice.io/csslib@4.0.12"
   }
 }
